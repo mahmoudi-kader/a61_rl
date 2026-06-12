@@ -1,0 +1,4 @@
+[core]
+    remote = mondataremote
+['remote "mondataremote"']
+    url = https://drive.google.com/drive/folders/1OQv9pCjup9maSF5ngPbcotKGogB0naqP
